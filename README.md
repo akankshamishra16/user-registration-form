@@ -8,6 +8,12 @@ Error messages are displayed dynamically, and a success message is shown when al
 
 This project helped strengthen understanding of JavaScript DOM manipulation, event handling, and form validation logic.
 
+Tech Stack:
+
+Frontend: HTML5, CSS3, JavaScript
+Deployment: GitHub Pages / codepen
+
+
 ## 🔗 Live Demo
 👉 CodePen: https://codepen.io/Akanksha-Mishra_/pen/XJKKPQj
 
